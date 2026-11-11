@@ -28,7 +28,7 @@
 - 📱 Currently transitioning into **iOS development (Swift / SwiftUI)**
 - 🧠 Strong **problem-solving mindset** and system thinking
 - 🎨 Background in **UI/UX design** with Figma and visual content creation
-- 🌍 International experience across **Spain, Colombia, Brazil, and Switzerland**
+- 🌍 International experience across **Spain, Colombia, Brazil, Argentina and Switzerland**
 - 🗣️ Multilingual: **Spanish 🇪🇸 | English 🇬🇧 | Portuguese 🇧🇷 | Catalan 🇪🇸**
 - 🚀 Interested in **technology, finance, and scalable digital systems**
 
