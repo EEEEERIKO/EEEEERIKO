@@ -23,7 +23,7 @@
 
 ## 🚀 About Me
 
-- 💻 Systems Engineering student focused on **building real-world software solutions**
+- 💻 Systems Engineering focused on **building real-world software solutions**
 - ⚙️ Experience developing **automation systems** for scheduling, inventory, and team coordination
 - 📱 Currently transitioning into **iOS development (Swift / SwiftUI)**
 - 🧠 Strong **problem-solving mindset** and system thinking
